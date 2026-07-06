@@ -1,0 +1,907 @@
+fileFormatVersion: 2
+guid: 40409a1fbc118fb449cedacba74d7326
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9103983290411151882
+    second: Human 1 64x48_0
+  - first:
+      213: -989926358469523170
+    second: Human 1 64x48_1
+  - first:
+      213: -9073625920812550631
+    second: Human 1 64x48_2
+  - first:
+      213: -1446101176485182286
+    second: Human 1 64x48_3
+  - first:
+      213: -71647413936978894
+    second: Human 1 64x48_4
+  - first:
+      213: 5661562316946781603
+    second: Human 1 64x48_5
+  - first:
+      213: 2046509550768914981
+    second: Human 1 64x48_6
+  - first:
+      213: -2466635073993312313
+    second: Human 1 64x48_7
+  - first:
+      213: -7349730281519216604
+    second: Human 1 64x48_8
+  - first:
+      213: 576226815741182517
+    second: Human 1 64x48_9
+  - first:
+      213: -3549371268988604222
+    second: Human 1 64x48_10
+  - first:
+      213: -4150762098299416042
+    second: Human 1 64x48_11
+  - first:
+      213: 4372947976144854143
+    second: Human 1 64x48_12
+  - first:
+      213: 2446304213955861013
+    second: Human 1 64x48_13
+  - first:
+      213: -1134170199914460099
+    second: Human 1 64x48_14
+  - first:
+      213: -4482734003884114038
+    second: Human 1 64x48_15
+  - first:
+      213: -7942122569328238193
+    second: Human 1 64x48_16
+  - first:
+      213: 3426135187776462587
+    second: Human 1 64x48_17
+  - first:
+      213: -3935084240889060689
+    second: Human 1 64x48_18
+  - first:
+      213: 7098757019509234419
+    second: Human 1 64x48_19
+  - first:
+      213: 7644253632242384985
+    second: Human 1 64x48_20
+  - first:
+      213: -5663317242571990990
+    second: Human 1 64x48_21
+  - first:
+      213: -9103642228681174882
+    second: Human 1 64x48_22
+  - first:
+      213: 3551466228896288713
+    second: Human 1 64x48_23
+  - first:
+      213: -1824502738845086300
+    second: Human 1 64x48_24
+  - first:
+      213: -4384689415799788984
+    second: Human 1 64x48_25
+  - first:
+      213: -1294024638863502532
+    second: Human 1 64x48_26
+  - first:
+      213: 968290234798952900
+    second: Human 1 64x48_27
+  - first:
+      213: -8378975780797116177
+    second: Human 1 64x48_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Human 1 64x48_0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 152
+        width: 21
+        height: 28
+      alignment: 9
+      pivot: {x: 0.4838068, y: 0.15993664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd83fdae6728a180800000000000000
+      internalID: -9103983290411151882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 152
+        width: 17
+        height: 28
+      alignment: 9
+      pivot: {x: 0.5000009, y: 0.12350137}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19c0a9c8331342f0800000000000000
+      internalID: -989926358469523170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_2
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 152
+        width: 17
+        height: 28
+      alignment: 9
+      pivot: {x: 0.43999168, y: 0.099211015}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916f0359c41041280800000000000000
+      internalID: -9073625920812550631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_3
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 152
+        width: 21
+        height: 29
+      alignment: 9
+      pivot: {x: 0.4838068, y: 0.12475744}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4835a44aa6eebe0800000000000000
+      internalID: -1446101176485182286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_4
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 152
+        width: 34
+        height: 30
+      alignment: 9
+      pivot: {x: 0.23995434, y: 0.11459503}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234063f7e05710ff0800000000000000
+      internalID: -71647413936978894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_5
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 152
+        width: 33
+        height: 19
+      alignment: 9
+      pivot: {x: 0.20115893, y: 0.15993701}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5b9575ee8e19e40800000000000000
+      internalID: 5661562316946781603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 103
+        width: 19
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5328867, y: 0.08750061}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5228603f799a66c10800000000000000
+      internalID: 2046509550768914981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 103
+        width: 19
+        height: 24
+      alignment: 9
+      pivot: {x: 0.55257857, y: 0.08217875}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c7fb101870c4cdd0800000000000000
+      internalID: -2466635073993312313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_8
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 103
+        width: 19
+        height: 24
+      alignment: 9
+      pivot: {x: 0.51789856, y: 0.08909003}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4288d1fdf33800a90800000000000000
+      internalID: -7349730281519216604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_9
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 103
+        width: 19
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5328883, y: 0.085288696}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532ce466c3b2ff700800000000000000
+      internalID: 576226815741182517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_10
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 103
+        width: 20
+        height: 19
+      alignment: 9
+      pivot: {x: 0.5642395, y: 0.12583722}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c0f4ffd2a91ebec0800000000000000
+      internalID: -3549371268988604222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_11
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 103
+        width: 20
+        height: 19
+      alignment: 9
+      pivot: {x: 0.5513916, y: 0.13034539}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61255bffcd78566c0800000000000000
+      internalID: -4150762098299416042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_12
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 103
+        width: 44
+        height: 20
+      alignment: 9
+      pivot: {x: 0.31312352, y: 0.110284805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7c9063f305dfac30800000000000000
+      internalID: 4372947976144854143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_13
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 103
+        width: 33
+        height: 20
+      alignment: 9
+      pivot: {x: 0.19113436, y: 0.110284805}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a5165b8b403f120800000000000000
+      internalID: 2446304213955861013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_14
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 55
+        width: 18
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5377848, y: 0.10552597}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3cc347563e9240f0800000000000000
+      internalID: -1134170199914460099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 56
+        width: 21
+        height: 25
+      alignment: 9
+      pivot: {x: 0.5323875, y: 0.13273132}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f3ceb8c212ac1c0800000000000000
+      internalID: -4482734003884114038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 55
+        width: 18
+        height: 25
+      alignment: 9
+      pivot: {x: 0.50000083, y: 0.13273117}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81e3943a99e7c190800000000000000
+      internalID: -7942122569328238193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_17
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 56
+        width: 15
+        height: 25
+      alignment: 9
+      pivot: {x: 0.500002, y: 0.11912903}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfed1e30dc31c8f20800000000000000
+      internalID: 3426135187776462587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_18
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 55
+        width: 19
+        height: 25
+      alignment: 9
+      pivot: {x: 0.54100436, y: 0.069943234}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa2e19c5bb5c369c0800000000000000
+      internalID: -3935084240889060689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_19
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 55
+        width: 26
+        height: 26
+      alignment: 9
+      pivot: {x: 0.52397156, y: 0.09247707}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa98aef5e9d38260800000000000000
+      internalID: 7098757019509234419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_20
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 55
+        width: 20
+        height: 24
+      alignment: 9
+      pivot: {x: 0.30522767, y: 0.103963375}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9500cc27d28d51a60800000000000000
+      internalID: 7644253632242384985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_21
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 55
+        width: 14
+        height: 24
+      alignment: 9
+      pivot: {x: 0.44434902, y: 0.11045567}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238d62239fad761b0800000000000000
+      internalID: -5663317242571990990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_22
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 7
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90963d40ad59a180800000000000000
+      internalID: -9103642228681174882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_23
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 8
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfc82df7b7594130800000000000000
+      internalID: 3551466228896288713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_24
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 7
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4967fc601ea6e0800000000000000
+      internalID: -1824502738845086300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_25
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 7
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84aa6d815347623c0800000000000000
+      internalID: -4384689415799788984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_26
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 7
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3310fd6273ba0ee0800000000000000
+      internalID: -1294024638863502532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_27
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 8
+        width: 23
+        height: 30
+      alignment: 9
+      pivot: {x: 0.4852149, y: 0.09192349}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1dbac96de007d00800000000000000
+      internalID: 968290234798952900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_28
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 8
+        width: 27
+        height: 30
+      alignment: 9
+      pivot: {x: 0.39924, y: 0.12593025}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe09cfbcbe5e7bb80800000000000000
+      internalID: -8378975780797116177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Human 1 64x48_29
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 14
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fa18c2f1f125a9c4eb3aefe89b5d4ef1
+      internalID: -142025229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 1ec2434a04fac7d439f9e97e17eeb3aa
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Human 1 64x48_0: -9103983290411151882
+      Human 1 64x48_1: -989926358469523170
+      Human 1 64x48_10: -3549371268988604222
+      Human 1 64x48_11: -4150762098299416042
+      Human 1 64x48_12: 4372947976144854143
+      Human 1 64x48_13: 2446304213955861013
+      Human 1 64x48_14: -1134170199914460099
+      Human 1 64x48_15: -4482734003884114038
+      Human 1 64x48_16: -7942122569328238193
+      Human 1 64x48_17: 3426135187776462587
+      Human 1 64x48_18: -3935084240889060689
+      Human 1 64x48_19: 7098757019509234419
+      Human 1 64x48_2: -9073625920812550631
+      Human 1 64x48_20: 7644253632242384985
+      Human 1 64x48_21: -5663317242571990990
+      Human 1 64x48_22: -9103642228681174882
+      Human 1 64x48_23: 3551466228896288713
+      Human 1 64x48_24: -1824502738845086300
+      Human 1 64x48_25: -4384689415799788984
+      Human 1 64x48_26: -1294024638863502532
+      Human 1 64x48_27: 968290234798952900
+      Human 1 64x48_28: -8378975780797116177
+      Human 1 64x48_29: -142025229
+      Human 1 64x48_3: -1446101176485182286
+      Human 1 64x48_4: -71647413936978894
+      Human 1 64x48_5: 5661562316946781603
+      Human 1 64x48_6: 2046509550768914981
+      Human 1 64x48_7: -2466635073993312313
+      Human 1 64x48_8: -7349730281519216604
+      Human 1 64x48_9: 576226815741182517
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

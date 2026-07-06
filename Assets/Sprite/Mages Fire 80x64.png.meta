@@ -1,0 +1,744 @@
+fileFormatVersion: 2
+guid: 93ea8d9cb8fc7764f8719192adc498c2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 769586727854661530
+    second: Mages Fire 80x64_0
+  - first:
+      213: 2089593219359972238
+    second: Mages Fire 80x64_1
+  - first:
+      213: 6156113426447710456
+    second: Mages Fire 80x64_2
+  - first:
+      213: 5810218999837254376
+    second: Mages Fire 80x64_3
+  - first:
+      213: 6552223292528969547
+    second: Mages Fire 80x64_4
+  - first:
+      213: 4795837480913765858
+    second: Mages Fire 80x64_5
+  - first:
+      213: 1844138302766723807
+    second: Mages Fire 80x64_6
+  - first:
+      213: -3830483716452052585
+    second: Mages Fire 80x64_7
+  - first:
+      213: -7927901520057103241
+    second: Mages Fire 80x64_8
+  - first:
+      213: 4198752862269762234
+    second: Mages Fire 80x64_9
+  - first:
+      213: -4105030228119709309
+    second: Mages Fire 80x64_10
+  - first:
+      213: 869676835338859086
+    second: Mages Fire 80x64_11
+  - first:
+      213: 5650531805015507606
+    second: Mages Fire 80x64_12
+  - first:
+      213: 4077088670962840556
+    second: Mages Fire 80x64_13
+  - first:
+      213: -8738517410666533527
+    second: Mages Fire 80x64_14
+  - first:
+      213: 3798961503420824828
+    second: Mages Fire 80x64_15
+  - first:
+      213: 9040786749266290213
+    second: Mages Fire 80x64_16
+  - first:
+      213: 3582247731778849681
+    second: Mages Fire 80x64_17
+  - first:
+      213: 8563992227214030561
+    second: Mages Fire 80x64_18
+  - first:
+      213: 8478788943578963298
+    second: Mages Fire 80x64_19
+  - first:
+      213: 5216244630782532989
+    second: Mages Fire 80x64_20
+  - first:
+      213: -672577210606507211
+    second: Mages Fire 80x64_21
+  - first:
+      213: -5606893942415416668
+    second: Mages Fire 80x64_22
+  - first:
+      213: -6356950363779726345
+    second: Mages Fire 80x64_23
+  - first:
+      213: -5531220355298451264
+    second: Mages Fire 80x64_24
+  - first:
+      213: -4640923976918181739
+    second: Mages Fire 80x64_25
+  - first:
+      213: 773083748571751920
+    second: Mages Fire 80x64_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 12
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Mages Fire 80x64_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 279
+        width: 20
+        height: 22
+      alignment: 9
+      pivot: {x: 0.6053909, y: 0.08993392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fd1a13d0f1eaa00800000000000000
+      internalID: 769586727854661530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_1
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 279
+        width: 19
+        height: 21
+      alignment: 9
+      pivot: {x: 0.57543826, y: 0.07442075}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b140d36f9bffc10800000000000000
+      internalID: 2089593219359972238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_2
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 279
+        width: 18
+        height: 22
+      alignment: 9
+      pivot: {x: 0.57026076, y: 0.09376526}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8bd6c7b88ee6550800000000000000
+      internalID: 6156113426447710456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_3
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 279
+        width: 19
+        height: 23
+      alignment: 9
+      pivot: {x: 0.58874995, y: 0.085767664}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e26680856b02a050800000000000000
+      internalID: 5810218999837254376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_5
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 215
+        width: 19
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5213332, y: 0.12991798}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e58e5a87cc3e8240800000000000000
+      internalID: 4795837480913765858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_8
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 216
+        width: 17
+        height: 23
+      alignment: 9
+      pivot: {x: 0.50794894, y: 0.09467216}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c87b2429f6af190800000000000000
+      internalID: -7927901520057103241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_10
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 152
+        width: 19
+        height: 25
+      alignment: 9
+      pivot: {x: 0.4857786, y: 0.10548034}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3891fa4c1c00807c0800000000000000
+      internalID: -4105030228119709309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_11
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 142
+        width: 46
+        height: 30
+      alignment: 9
+      pivot: {x: 0.26796457, y: 0.37389833}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4232c75976b11c00800000000000000
+      internalID: 869676835338859086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_12
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 140
+        width: 51
+        height: 32
+      alignment: 9
+      pivot: {x: 0.29866087, y: 0.40711212}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6920ff52db8ba6e40800000000000000
+      internalID: 5650531805015507606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_13
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 141
+        width: 47
+        height: 31
+      alignment: 9
+      pivot: {x: 0.25277904, y: 0.40411574}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3728e7b8ab49830800000000000000
+      internalID: 4077088670962840556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_14
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 144
+        width: 44
+        height: 28
+      alignment: 9
+      pivot: {x: 0.2697005, y: 0.3359386}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96da7a1b6bc8ab680800000000000000
+      internalID: -8738517410666533527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_15
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 151
+        width: 36
+        height: 21
+      alignment: 9
+      pivot: {x: 0.32360756, y: 0.120407104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc38ce0c5f98b430800000000000000
+      internalID: 3798961503420824828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_16
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 151
+        width: 25
+        height: 22
+      alignment: 9
+      pivot: {x: 0.4513623, y: 0.13151966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5266318f5a3577d70800000000000000
+      internalID: 9040786749266290213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_17
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 87
+        width: 19
+        height: 22
+      alignment: 9
+      pivot: {x: 0.59244335, y: 0.119237036}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b802e1553b6b130800000000000000
+      internalID: 3582247731778849681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 87
+        width: 29
+        height: 40
+      alignment: 9
+      pivot: {x: 0.65840465, y: 0.060894392}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e67c428e8969d670800000000000000
+      internalID: 8563992227214030561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_19
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 87
+        width: 35
+        height: 42
+      alignment: 9
+      pivot: {x: 0.6621316, y: 0.06893648}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d98832f95baa570800000000000000
+      internalID: 8478788943578963298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_20
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 87
+        width: 30
+        height: 41
+      alignment: 9
+      pivot: {x: 0.65762836, y: 0.061717894}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7dd457dad2d36840800000000000000
+      internalID: 5216244630782532989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_21
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 87
+        width: 28
+        height: 38
+      alignment: 9
+      pivot: {x: 0.6544113, y: 0.055561066}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ba6c527968aa6f0800000000000000
+      internalID: -672577210606507211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_22
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 87
+        width: 22
+        height: 30
+      alignment: 9
+      pivot: {x: 0.5491305, y: 0.08566462}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a22a0d7aaf4032b0800000000000000
+      internalID: -5606893942415416668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_23
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 87
+        width: 19
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5711124, y: 0.11816904}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f38e10235397c7a0800000000000000
+      internalID: -6356950363779726345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_24
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 23
+        width: 20
+        height: 22
+      alignment: 9
+      pivot: {x: 0.5945776, y: 0.113095716}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0a60c74682d33b0800000000000000
+      internalID: -5531220355298451264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_25
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 23
+        width: 24
+        height: 26
+      alignment: 9
+      pivot: {x: 0.48874155, y: 0.10506403}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598d23e4b30289fb0800000000000000
+      internalID: -4640923976918181739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Mages Fire 80x64_26
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 23
+        width: 28
+        height: 28
+      alignment: 9
+      pivot: {x: 0.41796985, y: 0.099497385}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f52f37c29b8aba00800000000000000
+      internalID: 773083748571751920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 22d9d0464f0035342963c6367f23f677
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Mages Fire 80x64_0: 769586727854661530
+      Mages Fire 80x64_1: 2089593219359972238
+      Mages Fire 80x64_10: -4105030228119709309
+      Mages Fire 80x64_11: 869676835338859086
+      Mages Fire 80x64_12: 5650531805015507606
+      Mages Fire 80x64_13: 4077088670962840556
+      Mages Fire 80x64_14: -8738517410666533527
+      Mages Fire 80x64_15: 3798961503420824828
+      Mages Fire 80x64_16: 9040786749266290213
+      Mages Fire 80x64_17: 3582247731778849681
+      Mages Fire 80x64_18: 8563992227214030561
+      Mages Fire 80x64_19: 8478788943578963298
+      Mages Fire 80x64_2: 6156113426447710456
+      Mages Fire 80x64_20: 5216244630782532989
+      Mages Fire 80x64_21: -672577210606507211
+      Mages Fire 80x64_22: -5606893942415416668
+      Mages Fire 80x64_23: -6356950363779726345
+      Mages Fire 80x64_24: -5531220355298451264
+      Mages Fire 80x64_25: -4640923976918181739
+      Mages Fire 80x64_26: 773083748571751920
+      Mages Fire 80x64_3: 5810218999837254376
+      Mages Fire 80x64_4: 6552223292528969547
+      Mages Fire 80x64_5: 4795837480913765858
+      Mages Fire 80x64_6: 1844138302766723807
+      Mages Fire 80x64_7: -3830483716452052585
+      Mages Fire 80x64_8: -7927901520057103241
+      Mages Fire 80x64_9: 4198752862269762234
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
